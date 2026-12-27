@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-chat-switch
+      name: dsh-deepseek-chat-switch

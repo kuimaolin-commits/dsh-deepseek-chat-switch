@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="DeepSeek chat switch">
+  <defs>
+    <linearGradient id="dsc-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5B79FF"/>
+      <stop offset="1" stop-color="#3D5AF0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="52" fill="#0F1115"/>
+  <path d="M64 12a52 52 0 0 1 0 104z" fill="url(#dsc-blue)"/>
+  <path d="M64 12v104" stroke="#ffffff" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M53 58l11 11 11-11" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

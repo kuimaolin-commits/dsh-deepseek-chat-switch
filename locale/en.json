@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek chat switch",
+    "description": "One window and one sidebar: switch between DeepSeek Harness and the real DeepSeek web chat at the brand mark, with a black HARNESS whale and a blue CHAT whale. The chat occupies the content column, signs in to the real site; opening the web conversation list temporarily replaces the DSH sidebar, and closing it restores it. The site's own blue whale is the refresh control, and the last product/sidebar layout is restored after a page refresh.",
+    "detail": "docs/DETAIL.md"
+  }
+}

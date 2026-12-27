@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek 聊天切换",
+    "description": "同一个窗口、同一个侧边栏：在侧边栏标志处用黑鲸鱼 HARNESS / 蓝鲸鱼 CHAT 切换 DeepSeek Harness 与网页聊天。聊天占右侧内容区，登录真实网页账号；展开网页会话栏时 DSH 侧栏自动让位，收起后恢复；聊天页官网的蓝鲸鱼就是刷新按钮；刷新页面后恢复上次产品与侧栏布局。",
+    "detail": "docs/DETAIL.md"
+  }
+}

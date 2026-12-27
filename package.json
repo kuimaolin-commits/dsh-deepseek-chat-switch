@@ -1,0 +1,51 @@
+{
+  "name": "dsh-deepseek-chat-switch",
+  "version": "1.1.5",
+  "private": true,
+  "type": "module",
+  "description": "One-window product switch at the DSH sidebar brand: black HARNESS and blue CHAT whales, a content-area DeepSeek web chat with real account login, and a website-sidebar toggle in the product menu.",
+  "keywords": ["dsh", "dsh-plugin", "deepseek", "chat", "switcher"],
+  "license": "MIT",
+  "author": "kuimaolin-commits",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kuimaolin-commits/dsh-deepseek-chat-switch.git"
+  },
+  "homepage": "https://github.com/kuimaolin-commits/dsh-deepseek-chat-switch#readme",
+  "bugs": {
+    "url": "https://github.com/kuimaolin-commits/dsh-deepseek-chat-switch/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.template.js",
+    "assets",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "安装说明.txt"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar"]
+    }
+  }
+}
